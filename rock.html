@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissors</title>
+</head>
+
+<body>
+
+    <script>
+
+/*
+        let humanScore = 0;
+        let computerScore = 0;
+
+        let playGame = () => {
+
+            let getComputerChoice = () => {
+                let rando = Math.floor(Math.random() * 3)
+                if (rando === 0) {
+                    return 'Rock'
+                } else if (rando === 1) {
+                    return 'Paper'
+                } else if (rando === 2) {
+                    return 'Scissors'
+                }
+            }
+
+            let getHumanChoice = () => {
+                let userInput = prompt('Enter Rock, Paper, or Scissors')
+                if (userInput === null) {
+                    return null
+                }
+
+                let normalized = userInput.trim().toLowerCase()
+                if (normalized === 'rock') {
+                    return 'Rock'
+                } else if (normalized === 'paper') {
+                    return 'Paper'
+                } else if (normalized === 'scissors') {
+                    return 'Scissors'
+                }
+                return null
+            }
+
+            let playRound = (humanChoice, computerChoice) => {
+                if (humanChoice === computerChoice) {
+                    return 'It is a TIE'
+                } else if (humanChoice === 'Rock' && computerChoice === 'Scissors' || humanChoice === 'Paper' && computerChoice === 'Rock' || humanChoice === 'Scissors' && computerChoice === 'Paper') {
+                    return 'You WIN'
+                } else if (computerChoice === 'Rock' && humanChoice === 'Scissors' || computerChoice === 'Paper' && humanChoice === 'Rock' || computerChoice === 'Scissors' && humanChoice === 'Paper') {
+                    return 'Computer WINS'
+                }
+            }
+
+            let scoring = (finalAnswer) => {
+                if (finalAnswer === 'Computer WINS') {
+                    humanScore = humanScore;
+                    computerScore = computerScore + 1;
+                } else if (finalAnswer === 'You WIN') {
+                    humanScore = humanScore + 1;
+                    computerScore = computerScore;
+                } else if (finalAnswer === 'It is a TIE') {
+                    humanScore = humanScore + 0;
+                    computerScore = computerScore + 0;
+                }
+                let points = `Your score is ${humanScore} & Computer is ${computerScore}`
+                return points;
+            }
+
+            let lastResult = ''
+            for (let i = 0; i < 5; i++) {
+                const humanChoice = getHumanChoice();
+                const computerChoice = getComputerChoice();
+
+                if (!humanChoice) {
+                    console.log('Invalid or cancelled input. Round skipped.')
+                    continue
+                }
+
+                let finalAnswer = playRound(humanChoice, computerChoice)
+                console.log(`Round ${i + 1}: You: ${humanChoice} | Computer: ${computerChoice} | ${finalAnswer}`)
+                lastResult = scoring(finalAnswer)
+            }
+
+            return lastResult || `Your score is ${humanScore} & Computer is ${computerScore}`
+        }
+
+        console.log(playGame())
+*/
+
+
+ 
+    </script> 
+</body>
+
+</html>
